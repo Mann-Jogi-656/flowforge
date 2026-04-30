@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#4f46e5" />
+    <meta name="description" content="FlowForge – Automate your business workflows without code." />
+    <meta name="robots" content="index,follow" />
+    <title>FlowForge – Workflow Automation</title>
+    <!-- Inline SVG favicon – no file dependency -->
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>"
+    />
+    <!-- Google Fonts (with fallback) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      /* Prevent flash of white on load */
+      html { background-color: #0f172a; }
+      body { margin: 0; padding: 0; }
+    </style>
+  </head>
+  <body>
+    <noscript>
+      <div style="font-family:sans-serif;text-align:center;padding:4rem;color:#94a3b8;background:#0f172a;min-height:100vh">
+        <h2>FlowForge requires JavaScript to run.</h2>
+        <p>Please enable JavaScript in your browser settings.</p>
+      </div>
+    </noscript>
+    <div id="root"></div>
+    <!-- Vite injects the module script here at build time -->
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
